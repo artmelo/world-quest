@@ -1,18 +1,19 @@
-# World Quest 🌍
+# World Quest 🧭
 
-A small, friendly 2–8-player geography game for a shared laptop, tablet or phone. Follow visual clues, guess countries and capitals, and decide whether to risk your turn’s points for a flag bonus.
+Learn countries, capitals, flags and continents together—or explore solo.
 
-- 197 countries, three clues and a short fact each
-- Grand Adventure is selected by default: 6 turns each; shorter trips are available
-- Clue Explorer: 4 choices and three clues
-- Map Explorer (hard): 8 choices and an animated, unlabelled border map
-- Correct answers turn green; wrong selections turn red and reveal the correct answer in green
-- Explicit device handoffs between turns
-- Country +100, capital +50; optional flag +100 or lose this turn’s points
-- No login, database, paid API or timer
-- Responsive, keyboard-friendly Vite + React app
+**[Play World Quest](https://world-quest-gilt.vercel.app/)**
 
-See [SPEC.md](SPEC.md) for the concise product specification.
+- **197 countries:** five visual clues each, featuring wildlife, culture, nature and landmarks.
+- **Play Together:** 2–8 players on one device; 2, 4 or 6 turns each. Grand Adventure defaults to 6.
+- **Three challenges:** Early Learners (continent guessing, four clues and map reveal), Clue Explorer (four choices), and Map Explorer (eight choices with animated border maps).
+- **Scoring:** country/continent +100; capital +50. Country modes offer a +100 flag gamble that risks only the current turn’s points.
+- **Fresh matches:** shuffled countries and answers, with immediate green/red feedback.
+- **Explore & Learn:** search, continent filters, surprise discoveries, country cards and map flights. Two practice levels, retries, missed-question reviews, favorites and a passport saved in your browser.
+- **Explorer styling:** compass logo, antique atlas background and animated flag deck with pause control.
 
+Responsive, keyboard-friendly and reduced-motion aware. No login or timer. Built with React + Vite and Vercel Analytics.
 
+**Development:** `npm ci`, then `npm run dev`. Checks: `npm test` and `npm run build`.
 
+[Data credits](DATA-SOURCES.md) · [Product spec](SPEC.md)
