@@ -17,3 +17,15 @@ Instant answer feedback, keyboard support, responsive layouts and reduced-motion
 React + Vite · Vercel Analytics
 
 [Data credits](DATA-SOURCES.md) · [Product spec](SPEC.md)
+
+## Run locally
+
+With Node.js 20.19+ or 22.12+, run `npm ci`, then `npm run dev`.
+Use `npm test` and `npm run build` to verify. The tracked
+`scripts/build-map.mjs` generates map data before development, tests and builds.
+
+## Licensing
+
+Code and documentation: [MIT](LICENSE). Country database: ODbL.
+Maps, flags and dependencies retain their own terms; see [data credits](DATA-SOURCES.md).
+The [AI-generated atlas and compass artwork](public/brand/README.md) has separate reuse terms.
